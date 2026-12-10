@@ -19,4 +19,3 @@
 + Every deployment is traceable to a commit SHA and can be rolled back.
 - Demo data is lost whenever an infrastructure pod restarts.
 - Port forwarding is for demos only; real users need an Ingress with HTTPS.
-19. Add five lines to LEARNING.md, commit, tag week-7, and push.

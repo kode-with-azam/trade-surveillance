@@ -11,7 +11,7 @@ trade-surveillance/
     detection-service/
     alert-case-service/
     gateway/
-  ui/trade-ui/            # React app (Week 5)
-  deploy/                 # Kubernetes files (Week 7)
+  ui/trade-ui/            # React app
+  deploy/                 # Kubernetes files
   docs/adr/               # decision records
   README.md  LEARNING.md

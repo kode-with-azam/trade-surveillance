@@ -29,9 +29,3 @@ docker build -f services/alert-case-service/Dockerfile -t alert-case-service .
 
 How to run docker image
 docker run -p 8080:8080 alert-case-service
-
-Week-2 Completed
-Week-3 Completed
-week-4 completed
-week-5 completed
-week-6 completed
