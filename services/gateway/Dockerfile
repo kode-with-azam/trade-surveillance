@@ -5,7 +5,7 @@ COPY . .
 RUN mvn -B -q -pl services/gateway -am -DskipTests package
 
 # ---------- Stage 2: run ----------
-FROM eclipse-temurin:21-jre AS runner
+FROM eclipse-temurin:24-jre AS runner
 WORKDIR /app
 RUN apt-get update \
  && apt-get install -y --no-install-recommends --only-upgrade libc6 libc-bin libc-gconv-modules-extra locales \
