@@ -71,7 +71,7 @@ Analysts open a case from an alert and move it from **Open** to **In review** to
 
 ![Case board](docs/images/img_4.png)
 
-![Case detail with the audit trail](docs/images/img_6.png)
+![Case detail with the audit trail](docs/images/img_5.png)
 
 ## Engineering decisions
 
@@ -87,7 +87,7 @@ Analysts open a case from an alert and move it from **Open** to **In review** to
 
 Security controls, the endpoint access matrix and known limits are documented in [SECURITY.md](docs/SECURITY.md).
 
-![Role-based access](docs/images/img_7.png)
+![Role-based access](docs/images/img_6.png)
 
 ## Deployment and CI/CD
 
